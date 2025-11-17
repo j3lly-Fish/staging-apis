@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://apisdatasystems.com
+
+# Sitemaps
+Sitemap: https://apisdatasystems.com/sitemap.xml
